@@ -1,0 +1,7 @@
+[theme]
+
+primaryColor = "#d9079d" #кнопки, акценты
+backgroundColor = "#f7eaf1" #фон
+secondaryBackgroundColor = "#631979" #виджеты, сайдбары
+textColor = "#711c6b" #текст
+font = "sans serif"
